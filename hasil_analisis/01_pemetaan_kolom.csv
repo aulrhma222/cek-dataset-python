@@ -1,0 +1,11 @@
+Kategori,Nama_Kolom
+Waktu,Waktu_Transaksi
+Angka,Harga_Pesanan
+Angka,Jarak_Kirim_KM
+Angka,Waktu_Tunggu_Menit
+Angka,Rating_Pelanggan
+Kategori,Kategori_Menu
+Kategori,Status_Promo
+Kategori,Tingkat_Keluhan
+Kategori,Status_Pesanan
+Identitas,ID_Pesanan
